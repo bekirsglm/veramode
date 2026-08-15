@@ -25,17 +25,17 @@ button { cursor:pointer; }
 .menu-trigger,.mobile-scroll-nav { display:none; }
 .mobile-drawer { display:none; }
 .hero { height:clamp(630px,calc(100vh - 140px),820px); color:white; display:flex; align-items:center; padding:8vh 8vw; position:relative; overflow:hidden; background:#eee9df; }
-.hero-image { object-fit:cover; object-position:center 28%; z-index:-2; width:calc(100% - 118px)!important; height:calc(100% - 30px)!important; left:54px!important; top:18px!important; right:auto!important; bottom:auto!important; }
-.hero-shade { position:absolute; left:54px; right:64px; top:18px; bottom:12px; z-index:-1; background:linear-gradient(90deg,rgba(25,22,18,.58),rgba(25,22,18,.04) 70%); }
-.hero-copy { max-width:590px; }
+.hero-image { object-fit:cover; object-position:center 28%; z-index:0; width:calc(100% - 112px)!important; height:calc(100% - 30px)!important; left:56px!important; top:18px!important; right:auto!important; bottom:auto!important; }
+.hero-shade { position:absolute; left:56px; right:56px; top:18px; bottom:12px; z-index:1; background:linear-gradient(90deg,rgba(25,22,18,.58),rgba(25,22,18,.04) 70%); }
+.hero-copy { max-width:590px; position:relative; z-index:2; }
 .eyebrow { font-size:9px; letter-spacing:.32em; margin:0 0 22px; }
 .hero h1 { font:500 clamp(56px,7vw,106px)/.78 var(--font-display),serif; letter-spacing:-.035em; margin:0; }
 .sale { font:500 23px/1 var(--font-display),serif; letter-spacing:.1em; margin:28px 0 12px; }
 .hero-note { width:360px; font-size:10px; line-height:1.8; margin:0 0 31px; }
 .hero-cta { display:inline-block; border-bottom:1px solid rgba(255,255,255,.8); padding:7px 1px; font-size:9px; letter-spacing:.08em; }
-.hero-badge { position:absolute; right:4vw; bottom:34px; border:1px solid rgba(255,255,255,.55); padding:12px 15px; text-align:right; font-size:7px; letter-spacing:.16em; line-height:1.8; }
+.hero-badge { position:absolute; right:4vw; bottom:34px; z-index:2; border:1px solid rgba(255,255,255,.55); padding:12px 15px; text-align:right; font-size:7px; letter-spacing:.16em; line-height:1.8; }
 .hero-badge b { font-size:9px; }
-.scroll-hint { position:absolute; left:50%; bottom:23px; transform:translateX(-50%); font-size:6px; letter-spacing:.2em; }
+.scroll-hint { position:absolute; left:50%; bottom:23px; z-index:2; transform:translateX(-50%); font-size:6px; letter-spacing:.2em; }
 .benefits { height:64px; display:grid; grid-template-columns:repeat(3,1fr); align-items:center; border-bottom:1px solid var(--line); font-size:8px; letter-spacing:.06em; text-align:center; }
 .benefits span+span { border-left:1px solid var(--line); }
 .benefits b { margin-right:8px; }
@@ -204,8 +204,8 @@ button { cursor:pointer; }
   .detail-prices { gap:6px; }
 
   .hero { width:1180px; max-width:none; height:520px; min-height:520px; padding:72px 0 38px 56px; overflow:hidden; }
-  .hero-image { width:1128px!important; max-width:none!important; height:492px!important; left:26px!important; top:14px!important; object-position:68% center; }
-  .hero-shade { width:1128px; height:492px; left:26px; top:14px; right:auto; bottom:auto; }
+  .hero-image { width:1128px!important; max-width:none!important; height:492px!important; left:26px!important; top:14px!important; object-position:68% center; z-index:0; }
+  .hero-shade { width:1128px; height:492px; left:26px; top:14px; right:auto; bottom:auto; z-index:1; }
   .hero-copy { width:610px; max-width:none; }
   .hero h1 { width:650px; font-size:92px; line-height:.75; }
   .sale { margin-top:38px; }
@@ -308,8 +308,8 @@ button { cursor:pointer; }
   .recommendations { width:104vw; overflow:hidden; }
 
   .hero { width:690px; max-width:none; height:432px; min-height:432px; padding:58px 0 24px 20px; display:flex; overflow:hidden; }
-  .hero-image { width:642px!important; max-width:none!important; height:404px!important; left:24px!important; top:14px!important; object-position:70% center; }
-  .hero-shade { width:642px; height:404px; left:24px; top:14px; right:auto; bottom:auto; }
+  .hero-image { width:642px!important; max-width:none!important; height:404px!important; left:24px!important; top:14px!important; object-position:70% center; z-index:0; }
+  .hero-shade { width:642px; height:404px; left:24px; top:14px; right:auto; bottom:auto; z-index:1; }
   .hero-copy { width:520px; max-width:none; }
   .eyebrow { margin-left:2px; margin-bottom:12px; }
   .hero h1 { width:520px; font-size:83px; line-height:.72; margin-left:1px; }
