@@ -9,15 +9,19 @@ button,input { color:inherit; font:inherit; }
 button { cursor:pointer; }
 .announcement { height:28px; background:#171713; color:#fff; display:flex; justify-content:center; align-items:center; gap:12px; font-size:8px; letter-spacing:.16em; }
 .site-header { height:112px; display:grid; grid-template-columns:190px 1fr auto; grid-template-rows:64px 48px; align-items:center; padding:0 3vw; border-bottom:1px solid var(--line); background:#fff; position:relative; z-index:20; }
-.logo { font:600 26px/1 var(--font-display),serif; letter-spacing:.16em; white-space:nowrap; width:max-content; }
+.logo { grid-column:1; grid-row:1; font:600 26px/1 var(--font-display),serif; letter-spacing:.16em; white-space:nowrap; width:max-content; }
 .logo span { font-family:var(--font-sans); font-size:8px; font-weight:500; letter-spacing:.38em; display:block; text-align:center; margin-top:5px; }
-.desktop-nav { grid-column:1/-1; display:flex; justify-content:center; gap:clamp(12px,2.3vw,36px); font-size:9px; letter-spacing:.07em; white-space:nowrap; align-self:center; }
+.desktop-nav { grid-column:1/-1; grid-row:2; display:flex; justify-content:center; gap:clamp(12px,2.3vw,36px); font-size:9px; letter-spacing:.07em; white-space:nowrap; align-self:center; }
 .desktop-nav a:hover { border-bottom:1px solid #111; }
-.header-actions { display:flex; gap:15px; align-self:center; }
+.header-actions { grid-column:3; grid-row:1; display:flex; gap:15px; align-self:center; justify-self:end; }
 .header-actions button { border:0; background:none; padding:2px; display:grid; place-items:center; min-width:34px; line-height:1; position:relative; }
 .header-actions i { font-style:normal; font-size:23px; height:24px; display:grid; place-items:center; }
 .header-actions svg,.menu-trigger svg { display:block; stroke-width:1.6; }
 .header-actions small { font-size:6px; letter-spacing:.04em; margin-top:2px; white-space:nowrap; }
+.header-actions button:nth-child(1) i { font-size:25px; transform:translateY(-1px); }
+.header-actions button:nth-child(2) i { font-size:21px; transform:translateY(1px); }
+.header-actions button:nth-child(3) i { font-size:27px; transform:translateY(-2px); }
+.header-actions button:nth-child(4) i { font-size:23px; transform:translateY(1px); }
 .menu-trigger,.mobile-scroll-nav { display:none; }
 .mobile-drawer { display:none; }
 .hero { height:clamp(630px,calc(100vh - 140px),820px); color:white; display:flex; align-items:center; padding:8vh 8vw; position:relative; overflow:hidden; }
@@ -135,11 +139,11 @@ button { cursor:pointer; }
 @media (max-width: 700px) {
   .announcement { height:24px; font-size:6px; gap:5px; white-space:nowrap; overflow:hidden; }
   .site-header { height:66px; padding:0 9px; grid-template-columns:34px 1fr auto; grid-template-rows:1fr; }
-  .menu-trigger { display:grid; place-items:center; border:0; background:none; font-size:21px; padding:3px; }
-  .logo { font-size:20px; justify-self:center; }
+  .menu-trigger { grid-column:1; grid-row:1; display:grid; place-items:center; border:0; background:none; font-size:21px; padding:3px; }
+  .logo { grid-column:2; grid-row:1; font-size:20px; justify-self:center; }
   .logo span { font-size:6px; margin-top:3px; }
   .desktop-nav { display:none; }
-  .header-actions { gap:0; }
+  .header-actions { grid-column:3; grid-row:1; gap:0; }
   .header-actions button { min-width:25px; padding:2px; }
   .header-actions i { font-size:18px; height:19px; }
   .header-actions small { display:none; }
