@@ -47,6 +47,12 @@ button { cursor:pointer; }
 .product-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:34px 12px; }
 .product-card { min-width:0; }
 .product-image-wrap { height:0; padding-bottom:137%; position:relative; overflow:hidden; background:#e9e6e0; }
+.product-card:nth-child(2) .product-image-wrap { padding-bottom:118%; }
+.product-card:nth-child(3) .product-image-wrap { padding-bottom:151%; }
+.product-card:nth-child(5) .product-image-wrap { padding-bottom:128%; }
+.product-card:nth-child(7) .product-image-wrap { padding-bottom:158%; }
+.product-card:nth-child(3n) { transform:translateY(12px); }
+.product-card:nth-child(4n) { transform:translateY(-8px); }
 .product-image-wrap>a { position:absolute; inset:0; display:block; z-index:1; }
 .product-image-wrap img { object-fit:cover; transition:transform .35s ease; }
 .product-card:hover img { transform:scale(1.015); }
@@ -55,8 +61,16 @@ button { cursor:pointer; }
 .heart { position:absolute; right:9px; top:8px; background:rgba(255,255,255,.9); border:0; border-radius:50%; width:31px; height:31px; font-size:18px; z-index:2; }
 .quick { opacity:0; position:absolute; bottom:12px; left:50%; transform:translateX(-50%); width:calc(100% - 24px); height:36px; border:0; background:rgba(255,255,255,.94); font-size:7px; letter-spacing:.14em; transition:.2s; z-index:2; }
 .product-card:hover .quick { opacity:1; }
+.product-card:nth-child(2) .quick { left:auto; right:7px; bottom:46px; transform:none; width:96px; height:30px; }
+.product-card:nth-child(4) .quick { left:8px; bottom:8px; transform:none; width:72%; }
+.product-card:nth-child(6) .quick { bottom:auto; top:54%; width:calc(100% - 58px); }
+.product-card:nth-child(7) .quick { left:58%; bottom:25px; width:88%; }
 .product-info { padding:13px 4px 0; }
 .product-name { display:block; font-size:10px; line-height:1.4; margin-bottom:8px; }
+.product-card:nth-child(2) .product-info { padding-top:24px; }
+.product-card:nth-child(3) .product-info { padding-top:7px; }
+.product-card:nth-child(5) .product-info { padding-left:13px; }
+.product-card:nth-child(7) .product-name { min-height:42px; width:88%; }
 .swatches { display:flex; align-items:center; gap:6px; height:15px; margin-bottom:8px; }
 .swatches span { width:10px; height:10px; border-radius:50%; border:1px solid #bbb; }
 .swatches span.active { outline:1px solid #333; outline-offset:2px; }
@@ -191,6 +205,11 @@ button { cursor:pointer; }
   .hero-note { width:330px; }
   .products-section,.recommendations { width:102vw; padding-inline:18px; }
   .product-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:28px 7px; }
+  .product-card:nth-child(2) .product-image-wrap { padding-bottom:112%; }
+  .product-card:nth-child(3) .product-image-wrap { padding-bottom:146%; }
+  .product-card:nth-child(5) .product-image-wrap { padding-bottom:122%; }
+  .quick { opacity:.88; }
+  .product-card:nth-child(2) .quick { right:3px; bottom:32px; width:88px; }
   .category-page { width:102vw; padding-inline:16px; }
   .category-head h1 { font-size:76px; }
   .category-tools { grid-template-columns:1fr 70px 1fr; }
@@ -250,9 +269,13 @@ button { cursor:pointer; }
   .products-section .section-heading { width:97vw; }
   .section-heading h2 { font-size:31px; }
   .product-grid { width:102vw; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px 2px; }
+  .product-card:nth-child(3n),.product-card:nth-child(4n) { transform:none; }
   .product-card:nth-child(2n) .product-image-wrap { padding-bottom:136%; }
   .product-card:nth-child(3n) .product-image-wrap { padding-bottom:147%; }
+  .product-card:nth-child(4n) .product-image-wrap { padding-bottom:124%; }
+  .product-card:nth-child(5n) .product-image-wrap { padding-bottom:154%; }
   .product-card:nth-child(3n) .product-info { padding-top:15px; }
+  .product-card:nth-child(4n) .product-info { padding-top:4px; }
   .product-info { padding-left:2px; padding-right:0; }
   .product-name { width:150px; height:auto; min-height:25px; font-size:9px; line-height:1.2; margin-bottom:4px; }
   .product-card:nth-child(2) .product-name,.product-card:nth-child(5) .product-name { width:112px; }
