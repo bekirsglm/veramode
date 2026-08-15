@@ -9,6 +9,6 @@ export function Footer() {
       <div><b>DESTEK</b><Link href="/">Sıkça Sorulan Sorular</Link><Link href="/">Kargo & Teslimat</Link><Link href="/">İade & Değişim</Link></div>
       <div><b>BİZİ TAKİP EDİN</b><Link href="/">Instagram</Link><Link href="/">Pinterest</Link><Link href="/">TikTok</Link></div>
     </div>
-    <div className="footer-bottom"><span>© 2026 VÉRA MODE</span><span>Demo interface created for educational content.</span></div>
+    <div className="footer-bottom"><span>© 2026 VÉRA MODE</span></div>
   </footer>;
 }
