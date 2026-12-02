@@ -2,9 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
-import { ProductCard } from "@/components/ProductCard";
 import { ProductDetailPanel } from "@/components/ProductDetailPanel";
-import { products } from "@/lib/products";
 
 export const metadata: Metadata = { title: "Luna Drapeli Midi Elbise | VÉRA MODE", description: "Akışkan dokulu, asimetrik omuzlu Luna Drapeli Midi Elbise. Vişne, taş ve siyah renk seçenekleriyle." };
 
@@ -16,6 +14,5 @@ export default function ProductPage() {
     </div>
     <ProductDetailPanel/>
   </main>
-  <section className="recommendations"><div className="section-heading"><div><p>STİLİNİ TAMAMLA</p><h2>Bunları da beğenebilirsiniz</h2></div></div><div className="product-grid">{products.slice(4,8).map((p) => <ProductCard key={p.slug} product={p}/>)}</div></section>
   <Footer/></>;
 }
