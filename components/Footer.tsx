@@ -2,7 +2,6 @@ import Link from "next/link";
 
 export function Footer() {
   return <footer>
-    <div className="newsletter"><p>VÉRA NOTES</p><h2>Yeni hikâyelerden haberdar olun.</h2><div><input aria-label="E-posta adresi" placeholder="E-posta adresiniz"/><button>KAYDOL →</button></div><small>Kaydolarak iletişim izni koşullarını kabul etmiş olursunuz.</small></div>
     <div className="footer-grid">
       <div><Link className="logo footer-logo" href="/">VÉRA <span>MODE</span></Link><p>Modern kadının gündelik ritmine eşlik eden zamansız parçalar.</p></div>
       <div><b>ALIŞVERİŞ</b><Link href="/category/elbise">Elbise</Link><Link href="/">Yeni Gelenler</Link><Link href="/">Outlet</Link></div>
